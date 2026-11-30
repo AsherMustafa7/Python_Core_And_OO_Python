@@ -1,0 +1,29 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# Testing and coverage caches
+**/.pytest_cache/
+.coverage
+htmlcov/
+
+# Static analysis caches
+**/.mypy_cache/
+**/.ruff_cache/
+
+# Build artifacts
+**/build/
+**/dist/
+*.egg-info/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
