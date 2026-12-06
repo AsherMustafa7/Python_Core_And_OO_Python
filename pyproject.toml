@@ -1,0 +1,22 @@
+
+[project]
+name = "python-core-and-oo-python"
+version = "0.1.0"
+description = "Python Core and Object-Oriented Programming learning repository."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ruff",
+    "mypy",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
