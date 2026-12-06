@@ -11,8 +11,10 @@ The objective is to normalize these inconsistent price values into a consistent 
 Implement the following function:
 
 ```python
-normalize_price(value: int | float | str | None) -> Decimal | None
+normalize_price(value: float | str | None) -> Decimal | None
 ```
+
+> In Python type hints, `float` also accepts `int` values, so `float | str | None` covers integers, floats, strings and `None`.
 
 The function should:
 
@@ -64,6 +66,13 @@ From the repository root:
 
 ```powershell
 uv run python features\t01-python-syntax-dynamic-typing-type-hints\t01-p03-normalizing-vendor-price-feeds\vendor_price.py
+```
+
+## Code Quality Checks
+
+```powershell
+uv run ruff check features\t01-python-syntax-dynamic-typing-type-hints\t01-p03-normalizing-vendor-price-feeds
+uv run mypy features\t01-python-syntax-dynamic-typing-type-hints\t01-p03-normalizing-vendor-price-feeds\vendor_price.py
 ```
 
 ## Industry Relevance
