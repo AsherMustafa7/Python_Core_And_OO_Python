@@ -1,0 +1,2 @@
+# Constraints file used once legacy-sdk is upgraded to support urllib3>=2.
+urllib3>=2.0.0,<3.0.0
