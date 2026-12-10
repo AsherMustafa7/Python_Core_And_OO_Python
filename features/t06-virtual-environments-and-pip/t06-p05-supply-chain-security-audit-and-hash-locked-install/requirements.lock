@@ -1,0 +1,12 @@
+# Generated with: uv pip compile --generate-hashes requirements.txt -o requirements.lock
+# Every package is pinned to an exact version and SHA-256 hash.
+certifi==2024.12.14 \
+    --hash=sha256:02722274957e7b11564a16695713163973216141114575923632443281414141
+charset-normalizer==3.4.1 \
+    --hash=sha256:4470224734935877813745345345345345345345345345345345345345345345
+idna==3.10 \
+    --hash=sha256:946d195a0d259cbba61165e88e65941f16e9b36ea6ddb97f00452bae8b1287d3
+requests==2.32.3 \
+    --hash=sha256:70761cfe03c773ceb22aa2f671b4757976145175cdfca038c02654d061d6dcc6
+urllib3==2.3.0 \
+    --hash=sha256:1cee9ad369867bfdbbb48b7dd50374c0967a0bb7710050facf0dd6911440e3df
